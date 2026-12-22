@@ -1,0 +1,94 @@
+{
+  "deck": "accents",
+  "title": "Accents",
+  "lines": [
+    {
+      "id": "accent-01",
+      "text": "a Chicago sports-radio caller"
+    },
+    {
+      "id": "accent-02",
+      "text": "a Wisconsin supper-club dad"
+    },
+    {
+      "id": "accent-03",
+      "text": "a Minnesota-nice neighbor"
+    },
+    {
+      "id": "accent-04",
+      "text": "a Boston townie"
+    },
+    {
+      "id": "accent-05",
+      "text": "a New York cab driver"
+    },
+    {
+      "id": "accent-06",
+      "text": "a Texas oilman"
+    },
+    {
+      "id": "accent-07",
+      "text": "a pirate captain"
+    },
+    {
+      "id": "accent-08",
+      "text": "an Old West prospector"
+    },
+    {
+      "id": "accent-09",
+      "text": "a film-noir detective"
+    },
+    {
+      "id": "accent-10",
+      "text": "a 1940s newsreel announcer"
+    },
+    {
+      "id": "accent-11",
+      "text": "a whispering nature-documentary narrator"
+    },
+    {
+      "id": "accent-12",
+      "text": "a Shakespearean actor"
+    },
+    {
+      "id": "accent-13",
+      "text": "a medieval town crier"
+    },
+    {
+      "id": "accent-14",
+      "text": "a sports play-by-play announcer"
+    },
+    {
+      "id": "accent-15",
+      "text": "an auctioneer"
+    },
+    {
+      "id": "accent-16",
+      "text": "a monster-truck rally announcer"
+    },
+    {
+      "id": "accent-17",
+      "text": "a trucker on a CB radio"
+    },
+    {
+      "id": "accent-18",
+      "text": "a surfer"
+    },
+    {
+      "id": "accent-19",
+      "text": "a late-night infomercial host"
+    },
+    {
+      "id": "accent-20",
+      "text": "a movie-trailer voice"
+    },
+    {
+      "id": "accent-21",
+      "text": "your dad on the phone with tech support"
+    },
+    {
+      "id": "accent-22",
+      "text": "a Victorian ghost"
+    }
+  ]
+}

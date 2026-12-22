@@ -1,0 +1,66 @@
+{
+  "deck": "badges",
+  "title": "Merit badges",
+  "lines": [
+    {
+      "id": "badge-01",
+      "text": "First One's on the House"
+    },
+    {
+      "id": "badge-02",
+      "text": "Persevered"
+    },
+    {
+      "id": "badge-03",
+      "text": "Chicago Handshake"
+    },
+    {
+      "id": "badge-04",
+      "text": "Fought Your Dad"
+    },
+    {
+      "id": "badge-05",
+      "text": "Lost to Your Dad"
+    },
+    {
+      "id": "badge-06",
+      "text": "86'd"
+    },
+    {
+      "id": "badge-07",
+      "text": "Hair of the Dog"
+    },
+    {
+      "id": "badge-08",
+      "text": "Designated Driver"
+    },
+    {
+      "id": "badge-09",
+      "text": "Last Call Legend"
+    },
+    {
+      "id": "badge-10",
+      "text": "Hundred Proof"
+    },
+    {
+      "id": "badge-11",
+      "text": "Taste Foe"
+    },
+    {
+      "id": "badge-12",
+      "text": "Bitter End"
+    },
+    {
+      "id": "badge-13",
+      "text": "Unfriended in Person"
+    },
+    {
+      "id": "badge-14",
+      "text": "Pants Intact"
+    },
+    {
+      "id": "badge-15",
+      "text": "Name on the Stool"
+    }
+  ]
+}

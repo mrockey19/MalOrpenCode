@@ -1,0 +1,42 @@
+/* Menus, lists, cards and tooltips: in the top layer, whole inside the window. */
+
+/* A popover inherits its text styles from wherever it was opened; it starts afresh instead.
+   What opens may set its own size and padding: these give way to any class of its own. */
+:where(.floating) {
+  position: fixed;
+  inset: auto;
+  width: max-content;
+  max-width: calc(100vw - 16px);
+  margin: 0;
+  padding: 4px;
+  overflow: hidden auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--bg-deep);
+  color: var(--text);
+  font: 400 13px/1.5 var(--font-ui);
+  letter-spacing: normal;
+  text-align: left;
+  text-transform: none;
+  white-space: normal;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+  -webkit-app-region: no-drag;
+}
+
+.tooltip {
+  max-width: 320px;
+  padding: 4px 8px;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  font-size: 12px;
+  pointer-events: none;
+}
+
+/* As much as fits on one side of its opener in the smallest window; longer text ends in "…". */
+.tooltipText {
+  display: -webkit-box;
+  overflow: hidden;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 12;
+}

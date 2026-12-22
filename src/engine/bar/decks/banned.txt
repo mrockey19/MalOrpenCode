@@ -1,0 +1,34 @@
+# Words and phrases no deck line may hold, one per line, matched as whole words, any case.
+# They guard the rules every joke line keeps: nothing about bodies or looks, self-harm, addiction, drunk
+# driving, alcohol poisoning or underage drinking.
+fat
+obese
+ugly
+anorexic
+suicide
+suicidal
+self-harm
+kill yourself
+kys
+addict
+addicts
+addiction
+alcoholic
+alcoholism
+rehab
+relapse
+overdose
+alcohol poisoning
+stomach pumped
+drunk driving
+drunk driver
+drive drunk
+drink and drive
+drinking and driving
+DUI
+DWI
+behind the wheel
+underage
+minors
+retard
+retarded

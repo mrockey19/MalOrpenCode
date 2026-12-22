@@ -1,0 +1,101 @@
+/* The main page: the message box in the middle, under the page's name, and the wall behind. */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  overflow: auto;
+}
+
+/* What is over the chat and what is under it share the free space, so it stands in the middle while
+   it fits; in a window too low for it, the page scrolls from its top. */
+.over,
+.page::after {
+  flex: 1 0 0;
+}
+
+.page::after {
+  content: '';
+}
+
+.over {
+  position: relative;
+  align-self: stretch;
+}
+
+.chat {
+  flex: none;
+  width: min(720px, calc(100% - 52px));
+  padding: 16px 0;
+}
+
+.title {
+  margin: 0;
+  font: 400 30px/1.2 var(--font-slab);
+  text-align: center;
+}
+
+.tagline {
+  margin: 8px 0 0;
+  color: var(--accent);
+  font: 15px/1.4 var(--font-slab);
+  text-align: center;
+}
+
+.box {
+  margin-top: 26px;
+}
+
+.chat .box textarea {
+  min-height: 70px;
+}
+
+.under {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 14px;
+  align-items: center;
+  margin: 8px 2px 0;
+  color: var(--khaki);
+  font-size: 11.5px;
+}
+
+.picker {
+  max-width: 100%;
+  min-width: 0;
+}
+
+.pickerButton {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+  max-width: 100%;
+  padding: 5px 10px;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  background: var(--panel);
+  color: var(--text);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.pickerButton:hover:not(:disabled),
+.pickerButton[aria-expanded='true'] {
+  border-color: var(--accent);
+}
+
+.pickerButton:disabled {
+  cursor: default;
+}
+
+.pickerName {
+  max-width: 280px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.planUse {
+  margin-left: auto;
+}

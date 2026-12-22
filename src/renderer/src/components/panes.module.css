@@ -1,0 +1,535 @@
+/* The pane beside a session (Changes, Files, Terminal) and the diff and code views. */
+
+.session {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-rows: minmax(0, 1fr);
+  height: 100%;
+  min-width: 0;
+}
+
+.side {
+  container-type: inline-size;
+  display: flex;
+  flex-direction: column;
+  width: clamp(320px, 34vw, 560px);
+  min-height: 0;
+  height: 100%;
+  border-left: 1px solid var(--line);
+  background: var(--bg-deep);
+}
+
+.tabs {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 2px;
+  height: 48px;
+  padding: 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+.tab {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 6px 10px;
+  border: 0;
+  border-radius: 7px;
+  background: none;
+  color: var(--text-dim);
+  font-size: 13px;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover {
+  background: color-mix(in srgb, var(--text) 6%, transparent);
+}
+
+.tab[aria-selected='true'] {
+  background: var(--bg);
+  color: var(--text);
+  font-weight: 600;
+}
+
+/* A narrow pane still fits all four tabs, by name alone. */
+@container (max-width: 420px) {
+  .tab svg {
+    display: none;
+  }
+}
+
+.badge {
+  color: var(--khaki);
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.panel {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.note {
+  padding: 16px;
+  color: var(--text-dim);
+  font-size: 13px;
+}
+
+.hint {
+  padding: 6px 12px;
+  color: var(--khaki);
+  font-size: 12px;
+}
+
+.dim {
+  color: var(--text-dim);
+}
+
+.paneBar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  font-size: 12px;
+}
+
+.branch {
+  font-family: var(--font-mono);
+  color: var(--text);
+}
+
+.small {
+  flex: none;
+  padding: 3px 9px;
+  font: 600 12px/1.4 var(--font-ui);
+}
+
+/* A pane's column: a bar, a list, then the file it shows. */
+.paneColumn {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+/* ---- Changes ----------------------------------------------------------- */
+.fileList {
+  flex: none;
+  max-height: 35%;
+  margin: 0;
+  padding: 4px 0;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+}
+
+.fileRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 4px 12px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: none;
+  color: var(--text);
+  font: 12px/1.4 var(--font-mono);
+  text-align: left;
+  cursor: pointer;
+}
+
+.fileRow:hover {
+  background: rgba(233, 181, 74, 0.08);
+}
+
+.fileRowOn {
+  border-left-color: var(--accent);
+  background: rgba(233, 181, 74, 0.14);
+}
+
+.mark {
+  flex: none;
+  width: 1ch;
+  font-weight: 700;
+}
+
+.modified,
+.renamed,
+.copied,
+.type-changed {
+  color: var(--accent);
+}
+
+.added,
+.untracked {
+  color: var(--green);
+}
+
+.deleted,
+.conflicted {
+  color: var(--red-text);
+}
+
+.filePath {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  direction: rtl;
+  text-align: left;
+}
+
+.counts {
+  display: flex;
+  flex: none;
+  gap: 6px;
+}
+
+.minus {
+  color: var(--red-text);
+}
+
+.plus {
+  color: var(--green);
+}
+
+.fileDetail {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fileHead {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--line);
+  font: 12px/1.3 var(--font-mono);
+}
+
+/* ---- Files ------------------------------------------------------------- */
+.tree {
+  flex: none;
+  max-height: 40%;
+  margin: 0;
+  padding: 4px 0;
+  overflow-y: auto;
+  border-bottom: 1px solid var(--line);
+  list-style: none;
+}
+
+.treeFull {
+  flex: 1;
+  max-height: none;
+}
+
+.subtree {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.treeRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  width: 100%;
+  padding: 2px 12px;
+  border: 0;
+  border-left: 3px solid transparent;
+  background: none;
+  color: var(--text);
+  font: 12px/1.5 var(--font-mono);
+  text-align: left;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.treeRow:hover {
+  background: rgba(233, 181, 74, 0.08);
+}
+
+.treeIcon {
+  flex: none;
+  width: 1.5ch;
+  color: var(--khaki);
+}
+
+/* ---- Terminal ---------------------------------------------------------- */
+.termTabs {
+  display: flex;
+  flex: 1;
+  gap: 4px;
+  min-width: 0;
+  overflow-x: auto;
+}
+
+.termTab {
+  display: flex;
+  flex: none;
+  align-items: center;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+}
+
+.termTabOn {
+  border-color: var(--accent);
+}
+
+.termTabButton,
+.termClose,
+.termNew {
+  border: 0;
+  background: none;
+  color: var(--text);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.termTabButton {
+  padding: 2px 4px 2px 8px;
+}
+
+.termClose {
+  padding: 2px 7px 2px 3px;
+  color: var(--text-dim);
+}
+
+.termClose:hover,
+.termNew:hover {
+  color: var(--accent);
+}
+
+.termNew {
+  flex: none;
+  padding: 0 6px;
+  font-size: 16px;
+}
+
+.terminalHost {
+  flex: 1;
+  min-height: 0;
+  padding: 6px 0 6px 10px;
+  background: var(--bg-deep);
+}
+
+.terminalHost :global(.malorpencode-terminal) {
+  height: 100%;
+}
+
+/* ---- Browser ----------------------------------------------------------- */
+.browserTabTitle {
+  max-width: 160px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.browserEmpty {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px;
+  color: var(--text-dim);
+  font-size: 13px;
+  text-align: center;
+}
+
+.addressBar {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  padding: 6px 10px;
+  border-bottom: 1px solid var(--line);
+}
+
+.navButton {
+  flex: none;
+  width: 26px;
+  height: 26px;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  color: var(--text);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.navButton:disabled {
+  color: var(--line);
+  cursor: default;
+}
+
+.navButton:not(:disabled):hover {
+  color: var(--accent);
+}
+
+.address {
+  flex: 1;
+  min-width: 0;
+  padding: 5px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+  color: var(--text);
+  font: 12px/1.2 var(--font-mono);
+}
+
+.address:focus {
+  outline: none;
+  border-color: var(--accent);
+}
+
+.channelNotice {
+  flex: none;
+  padding: 7px 10px;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-deep);
+  color: var(--accent);
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.channelNotice[data-kind='blocked'] {
+  color: var(--red-text);
+}
+
+.driving {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  background: var(--red-fill);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.drivingUser {
+  background: var(--oxblood);
+  letter-spacing: 0.3px;
+  text-transform: none;
+}
+
+.drivingButton {
+  margin-left: auto;
+  padding: 3px 9px;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  background: #fff;
+  color: var(--oxblood);
+  font: 700 12px/1.3 var(--font-ui);
+  cursor: pointer;
+}
+
+/* Where the browser view is laid; the view itself is drawn by main, above the page. */
+.browserSlot {
+  flex: 1;
+  min-height: 0;
+  background: #fff;
+}
+
+/* ---- diffs and code ---------------------------------------------------- */
+.diff {
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 4px 0;
+  background: var(--bg-deep);
+  font: 12px/1.5 var(--font-mono);
+}
+
+.hunk {
+  padding: 4px 12px;
+  color: var(--link);
+  white-space: pre;
+}
+
+.diffRow {
+  display: flex;
+  min-width: max-content;
+  white-space: pre;
+}
+
+.lineNo {
+  flex: none;
+  width: 4ch;
+  padding-right: 6px;
+  color: var(--khaki);
+  text-align: right;
+  user-select: none;
+}
+
+.sign {
+  flex: none;
+  width: 2ch;
+  padding-left: 6px;
+  user-select: none;
+}
+
+.code {
+  padding-right: 12px;
+}
+
+.rowRemoved {
+  background: rgba(200, 48, 43, 0.18);
+}
+
+.rowRemoved .sign {
+  color: var(--red-text);
+}
+
+.rowAdded {
+  background: rgba(156, 203, 116, 0.14);
+}
+
+.rowAdded .sign {
+  color: var(--green);
+}
+
+.rowNote {
+  color: var(--text-dim);
+  font-style: italic;
+}
+
+.codeView {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  background: var(--bg-deep);
+  font: 12px/1.5 var(--font-mono);
+}
+
+.gutter {
+  flex: none;
+  margin: 0;
+  padding: 8px 8px 8px 12px;
+  color: var(--khaki);
+  text-align: right;
+  user-select: none;
+}
+
+.codeText {
+  flex: 1;
+  margin: 0;
+  padding: 8px 12px 8px 4px;
+  font: inherit;
+}

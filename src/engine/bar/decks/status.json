@@ -1,0 +1,1011 @@
+{
+  "deck": "status",
+  "title": "Status phrases",
+  "lines": [
+    {
+      "id": "malort-face-01",
+      "text": "Wincing preemptively",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-02",
+      "text": "Reading the back label for courage",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-03",
+      "text": "Persevering. Allegedly.",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-04",
+      "text": "Making the face. Don't look at me.",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-05",
+      "text": "Pretending to enjoy this",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-06",
+      "text": "Counting to three and slamming it",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-07",
+      "text": "Letting the regret settle to the bottom of the glass",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-08",
+      "text": "Waiting for the aftertaste to fade (it won't)",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-09",
+      "text": "Wincing at your codebase",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-10",
+      "text": "Gargling wormwood and reading your diff",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-11",
+      "text": "Wiping my tongue on a coaster",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-12",
+      "text": "Blaming the grapefruit",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-13",
+      "text": "Chasing it with tap water and a stack trace",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-14",
+      "text": "Nodding like it was smooth",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-15",
+      "text": "Tasting a tire fire and a hint of your CSS",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-16",
+      "text": "Asking the bartender what I did to deserve this",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-17",
+      "text": "Blinking until the bar comes back",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-18",
+      "text": "Reading your code through one open eye",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-19",
+      "text": "Telling everyone it's an acquired taste",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-20",
+      "text": "Holding the stool so it doesn't leave",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-21",
+      "text": "Shaking it off like a wet dog",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-22",
+      "text": "Scraping the wormwood off my teeth",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-23",
+      "text": "Checking the glass for a warning label",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-24",
+      "text": "Regretting the shot, then the repo",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-25",
+      "text": "Swallowing hard and opening your config",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-26",
+      "text": "Chewing a pencil to get the taste out",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-27",
+      "text": "Wondering who does this on purpose",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-28",
+      "text": "Making small talk with your linter",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-29",
+      "text": "Saying \"not bad\" while my face disagrees",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-30",
+      "text": "Looking for the pickle jar",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-31",
+      "text": "Getting the feeling back in my tongue",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-32",
+      "text": "Rolling up the one sleeve I have left",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-33",
+      "text": "Warming up the stool",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-34",
+      "text": "Putting your name on the tab",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-35",
+      "text": "Sniffing the empty glass, against advice",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-36",
+      "text": "Burping up a dandelion",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-37",
+      "text": "Convincing my stomach we had a deal",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-38",
+      "text": "Reading the room, then the README",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-39",
+      "text": "Cracking my knuckles and one molar",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-40",
+      "text": "Deciding what's more bitter, this or your commits",
+      "tier": "malort-face"
+    },
+    {
+      "id": "buzzed-01",
+      "text": "Shittin' my britches",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-02",
+      "text": "Fighting your dad",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-03",
+      "text": "Fighting my dad",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-04",
+      "text": "Unfriending someone in person",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-05",
+      "text": "Kicking my own mouth in the balls",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-06",
+      "text": "Doing a Chicago handshake",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-07",
+      "text": "Telling the bartender I'm fine",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-08",
+      "text": "Arguing with the jukebox",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-09",
+      "text": "Squinting at your regex like it owes me twenty bucks",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-10",
+      "text": "Third shot in. We're basically family now.",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-11",
+      "text": "Putting a lawn chair on this memory address. Dibs.",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-12",
+      "text": "Ordering another round of tests",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-13",
+      "text": "Swearing at your code in Swedish",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-14",
+      "text": "Mishearing your order",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-15",
+      "text": "Explaining your own code to you",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-16",
+      "text": "Feeding the jukebox your lunch money",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-17",
+      "text": "Winning an argument with a coat rack",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-18",
+      "text": "Telling the pool table about your architecture",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-19",
+      "text": "Getting overly familiar with your types",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-20",
+      "text": "Rounding up to \"basically done\"",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-21",
+      "text": "Calling next on the dartboard",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-22",
+      "text": "Buying the null pointer a beer",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-23",
+      "text": "Sharing a stool with a race condition",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-24",
+      "text": "Signing your dad up for karaoke",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-25",
+      "text": "Eating a pickled egg on principle",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-26",
+      "text": "Volunteering you for the meat raffle",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-27",
+      "text": "Giving your variables nicknames",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-28",
+      "text": "Pitching the bartender a startup",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-29",
+      "text": "Learning about your life from your commit history",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-30",
+      "text": "Putting ketchup on a hot dog to feel something",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-31",
+      "text": "Borrowing a pen from Gary",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-32",
+      "text": "Leaning on the wrong wall",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-33",
+      "text": "Letting the tests have one too",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-34",
+      "text": "Getting loud about tabs and spaces",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-35",
+      "text": "Sorting your imports by smell",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-36",
+      "text": "Toasting your oldest TODO",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-37",
+      "text": "Betting the tip jar it compiles",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-38",
+      "text": "Reading your diff in a radio voice",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-39",
+      "text": "Telling your linter to relax",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-40",
+      "text": "Cutting this bug into squares, tavern style",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-41",
+      "text": "Reopening a fight from 2009",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-42",
+      "text": "Holding your beer. Also your branch.",
+      "tier": "buzzed"
+    },
+    {
+      "id": "lit-01",
+      "text": "Fighting your dad in the parking lot",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-02",
+      "text": "Losing to your dad in the parking lot",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-03",
+      "text": "Texting \"u up\" to the compiler",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-04",
+      "text": "Starting a land war with the bouncer",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-05",
+      "text": "Fighting your linter in the alley behind the bar",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-06",
+      "text": "Bar-fighting a null pointer",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-07",
+      "text": "Arm-wrestling the garbage collector",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-08",
+      "text": "Sweating through my good flannel",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-09",
+      "text": "Challenging a parking meter",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-10",
+      "text": "Shouting \"BEARS\" at nobody",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-11",
+      "text": "Flipping to the gun channel",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-12",
+      "text": "Climbing on the bar to make a point about YAML",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-13",
+      "text": "Getting cut off by your type checker",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-14",
+      "text": "Headbutting a merge conflict",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-15",
+      "text": "Throwing darts at the stack trace",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-16",
+      "text": "Putting a dependency through a card table",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-17",
+      "text": "Yelling at a pothole",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-18",
+      "text": "Challenging your dad to a rematch",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-19",
+      "text": "Skipping a step. Nobody saw that.",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-20",
+      "text": "Getting thrown out of my own terminal",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-21",
+      "text": "Riding a Zamboni through your codebase",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-22",
+      "text": "Losing a staring contest with a semicolon",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-23",
+      "text": "Losing one shoe and two edge cases",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-24",
+      "text": "Singing your error log at karaoke",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-25",
+      "text": "Threatening a sandwich",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-26",
+      "text": "Telling a traffic cone it's out of line",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-27",
+      "text": "Kicking the cigarette machine until it compiles",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-28",
+      "text": "Fistfighting a cache and losing twice",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-29",
+      "text": "Air-guitaring through your error handling",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-30",
+      "text": "Hurling a stool at a deprecation warning",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-31",
+      "text": "Making enemies at the pool table",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-32",
+      "text": "Sword-fighting your linter with a pool cue",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-33",
+      "text": "Putting a fist through your CSS",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-34",
+      "text": "Spilling something on your lockfile",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-35",
+      "text": "Getting your stack trace tattooed",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-36",
+      "text": "Starting a conga line with your containers",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-37",
+      "text": "Wearing the bar rag like a cape",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-38",
+      "text": "Daring a timezone to come outside",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-39",
+      "text": "Picking a fight with DNS. It's always DNS.",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-40",
+      "text": "Howling at the neon sign",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-41",
+      "text": "Eating a whole lemon to prove a point",
+      "tier": "lit"
+    },
+    {
+      "id": "hammered-01",
+      "text": "Hugging a planter",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-02",
+      "text": "Seeing two of you (both disappointing)",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-03",
+      "text": "Sobbing about the '85 Bears",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-04",
+      "text": "Calling my dad to tell him what you did",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-05",
+      "text": "Waking up in Wisconsin",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-06",
+      "text": "Forgetting my own name",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-07",
+      "text": "Licking the 9-volt to see if the build's live",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-08",
+      "text": "Shivering under the L tracks while the tests run",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-09",
+      "text": "Doing a voice nobody asked for",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-10",
+      "text": "Finishing a job you didn't order",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-11",
+      "text": "Crying in the walk-in cooler",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-12",
+      "text": "Apologizing to the jukebox",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-13",
+      "text": "Giving a toast at a stranger's birthday",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-14",
+      "text": "Introducing myself to the mirror again",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-15",
+      "text": "Typing with my forehead",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-16",
+      "text": "Losing a fistfight to my own jacket",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-17",
+      "text": "Telling your database I love it",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-18",
+      "text": "Looking for my phone with my phone",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-19",
+      "text": "Eating somebody's leftover nachos",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-20",
+      "text": "Falling off a stool I wasn't on",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-21",
+      "text": "Calling my ex-framework",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-22",
+      "text": "Arguing with the exit sign",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-23",
+      "text": "Reading the same line for the ninth time",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-24",
+      "text": "Losing your brackets in the couch",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-25",
+      "text": "Singing the wrong words to your error log",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-26",
+      "text": "Asking the ATM for advice",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-27",
+      "text": "Wearing a shoe that isn't mine",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-28",
+      "text": "Weeping over a semicolon",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-29",
+      "text": "Sleeping standing up. Still coding.",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-30",
+      "text": "Naming a variable after my old dog",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-31",
+      "text": "Hearing the ice machine say my name",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-32",
+      "text": "Waving back at a cardboard cutout",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-33",
+      "text": "Paying the tab with a library card",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-34",
+      "text": "Forgetting why I'm mad. Still mad.",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-35",
+      "text": "Dropping your stack. Picking most of it up.",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-36",
+      "text": "Holding a funeral for a deleted test",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-37",
+      "text": "Telling a urinal cake my dreams",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-38",
+      "text": "Counting my hands. Getting three.",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-39",
+      "text": "Missing the keyboard on the first try",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-40",
+      "text": "Hugging the dumpster behind your repo",
+      "tier": "hammered"
+    },
+    {
+      "id": "blackout-01",
+      "text": "zzz",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-02",
+      "text": "Shhhhhhhh",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-03",
+      "text": "…",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-04",
+      "text": "Face down in an Italian beef",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-05",
+      "text": "Snoring in hex",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-06",
+      "text": "Drooling on your keyboard",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-07",
+      "text": "Running on fumes and spite",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-08",
+      "text": "Finishing this with one eye shut",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-09",
+      "text": "Muttering at the floor",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-10",
+      "text": "Typing from under the pool table",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-11",
+      "text": "Losing a fight with gravity",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-12",
+      "text": "Hearing last call from very far away",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-13",
+      "text": "Blinking one eye at a time",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-14",
+      "text": "Becoming part of the carpet",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-15",
+      "text": "Sliding off the stool in slow motion",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-16",
+      "text": "Making friends with the drain",
+      "tier": "blackout"
+    },
+    {
+      "id": "hungover-01",
+      "text": "Dying quietly",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-02",
+      "text": "Avoiding the light",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-03",
+      "text": "Swearing off Malört (again)",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-04",
+      "text": "Drinking pickle juice",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-05",
+      "text": "Wishing I'd stuck with the bourbon",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-06",
+      "text": "Asking the sun to keep it down",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-07",
+      "text": "Eating dry toast over your keyboard",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-08",
+      "text": "Reading your code through my fingers",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-09",
+      "text": "Regretting the pickled egg specifically",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-10",
+      "text": "Tiptoeing around the tests",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-11",
+      "text": "Not speaking to the jukebox",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-12",
+      "text": "Wearing sunglasses to a code review",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-13",
+      "text": "Finding a dart in my coat",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-14",
+      "text": "Checking what I did to your repo",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-15",
+      "text": "Apologizing to your repo in person",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-16",
+      "text": "Keeping one hand on the wall",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-17",
+      "text": "Ordering eggs and a second chance",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-18",
+      "text": "Trying to remember who Gary is",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-19",
+      "text": "Fixing it quietly. Type softer.",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-20",
+      "text": "Drinking coffee like it's a punishment",
+      "tier": "hungover"
+    },
+    {
+      "id": "designated-driver-01",
+      "text": "Working",
+      "tier": "designated-driver"
+    },
+    {
+      "id": "designated-driver-02",
+      "text": "Being responsible (gross)",
+      "tier": "designated-driver"
+    }
+  ]
+}

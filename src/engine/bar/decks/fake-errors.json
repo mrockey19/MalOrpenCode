@@ -1,0 +1,70 @@
+{
+  "deck": "fake-errors",
+  "title": "Fake errors",
+  "lines": [
+    {
+      "id": "error-01",
+      "text": "Error 0x86: user too sober to continue."
+    },
+    {
+      "id": "error-02",
+      "text": "Segmentation fault (core dumped in the alley)."
+    },
+    {
+      "id": "error-03",
+      "text": "ENOMALORT: no such shot or directory."
+    },
+    {
+      "id": "error-04",
+      "text": "Kernel panic: the kernel saw your code."
+    },
+    {
+      "id": "error-05",
+      "text": "418: I'm a shot glass."
+    },
+    {
+      "id": "error-06",
+      "text": "Warning: your dad called. He's not mad, just disappointed."
+    },
+    {
+      "id": "error-07",
+      "text": "Error 402: your tab is due."
+    },
+    {
+      "id": "error-08",
+      "text": "Timeout: he stepped out in 2019."
+    },
+    {
+      "id": "error-09",
+      "text": "Disk full. Of regret."
+    },
+    {
+      "id": "error-10",
+      "text": "Permission denied by your dad."
+    },
+    {
+      "id": "error-11",
+      "text": "Unhandled promise: he said he'd call."
+    },
+    {
+      "id": "error-12",
+      "text": "Stack overflow in the walk-in cooler."
+    },
+    {
+      "id": "error-13",
+      "text": "Connection reset by pierogi."
+    },
+    {
+      "id": "error-14",
+      "text": "fatal: not a bar repository."
+    },
+    {
+      "id": "error-15",
+      "text": "Out of memory. Mostly Thursday's."
+    },
+    {
+      "id": "error-16",
+      "text": "Exit code 1: him. Exit code 2: also him."
+    }
+  ]
+}

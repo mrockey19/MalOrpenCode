@@ -1,0 +1,38 @@
+{
+  "deck": "titles",
+  "title": "Toast and card titles",
+  "lines": [
+    {
+      "id": "bartender",
+      "text": "The Bartender"
+    },
+    {
+      "id": "renamed",
+      "text": "Renamed"
+    },
+    {
+      "id": "badge",
+      "text": "Merit badge unlocked"
+    },
+    {
+      "id": "last-call",
+      "text": "Last call"
+    },
+    {
+      "id": "malort-face",
+      "text": "Malört face"
+    },
+    {
+      "id": "error",
+      "text": "Error"
+    },
+    {
+      "id": "joke",
+      "text": "Joke card"
+    },
+    {
+      "id": "hall-of-shame",
+      "text": "Hall of Shame"
+    }
+  ]
+}

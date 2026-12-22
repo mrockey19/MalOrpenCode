@@ -1,0 +1,482 @@
+{
+  "deck": "jokes",
+  "title": "Joke cards and Malört facts",
+  "lines": [
+    {
+      "id": "joke-01",
+      "text": "Malört is 70 proof, and every one of those proofs says you shouldn't."
+    },
+    {
+      "id": "joke-02",
+      "text": "Prohibition agents tasted it and ruled it medicine. Nobody has appealed."
+    },
+    {
+      "id": "joke-03",
+      "text": "The old label said only 1 in 49 men would drink it. The other 48 had lawyers."
+    },
+    {
+      "id": "joke-04",
+      "text": "Florida made it for about 30 years. Florida has never apologized."
+    },
+    {
+      "id": "joke-05",
+      "text": "The Malört 5K gives two bottles to whoever finishes last. Finally, a sport for us."
+    },
+    {
+      "id": "joke-06",
+      "text": "Old ads called it two-fisted: one fist for the glass, one to hold the bar."
+    },
+    {
+      "id": "joke-07",
+      "text": "Legend says Carl Jeppson smoked so much he couldn't taste it. Lucky him."
+    },
+    {
+      "id": "joke-08",
+      "text": "Malört fact: \"malört\" is Swedish for wormwood. \"Wormwood\" is English for \"why\"."
+    },
+    {
+      "id": "joke-09",
+      "text": "Malört fact: the shelf life is forever, because nobody has ever finished a bottle."
+    },
+    {
+      "id": "joke-10",
+      "text": "The tongue has five tastes. Malört found a sixth, and it's \"why\"."
+    },
+    {
+      "id": "joke-11",
+      "text": "The recipe is secret. Not to protect it. To protect you."
+    },
+    {
+      "id": "joke-12",
+      "text": "It's called a digestif because it digests your dignity."
+    },
+    {
+      "id": "joke-13",
+      "text": "Shot one: shock. Shot two: denial. Shot three: you're registered to vote here."
+    },
+    {
+      "id": "joke-14",
+      "text": "Malört doesn't go bad. It started there."
+    },
+    {
+      "id": "joke-15",
+      "text": "A guy walks into a bar with a pull request. Bartender: \"We don't serve your kind.\" \"Developers?\" \"People who push to main on a Friday.\""
+    },
+    {
+      "id": "joke-16",
+      "text": "Your code walks into a bar. Doesn't compile. Walks into the bar again. And again. Bartender calls the cops."
+    },
+    {
+      "id": "joke-17",
+      "text": "Why don't Malört drinkers play poker? Everybody can read the face."
+    },
+    {
+      "id": "joke-18",
+      "text": "Deep dish isn't pizza. It's a casserole with a mortgage. Fight me. Actually, fight your dad."
+    },
+    {
+      "id": "joke-19",
+      "text": "Ketchup on a Chicago dog: legal in 49 states. Not this one, pal."
+    },
+    {
+      "id": "joke-20",
+      "text": "Indiana is Illinois' basement, and it smells about right."
+    },
+    {
+      "id": "joke-21",
+      "text": "In Wisconsin \"a couple drinks\" is a unit of measure. The unit is fourteen."
+    },
+    {
+      "id": "joke-22",
+      "text": "Packers fans are like Malört: cheesier, and impossible to get rid of."
+    },
+    {
+      "id": "joke-23",
+      "text": "Chicago has two seasons: winter and construction. Malört works in both."
+    },
+    {
+      "id": "joke-24",
+      "text": "Standup is group therapy where nobody gets better."
+    },
+    {
+      "id": "joke-25",
+      "text": "LinkedIn influencers are just Malört with a ring light."
+    },
+    {
+      "id": "joke-26",
+      "text": "HR called. They want to know why your laptop smells like wormwood."
+    },
+    {
+      "id": "joke-27",
+      "text": "The cloud is just someone else's computer. Malört is just someone else's revenge."
+    },
+    {
+      "id": "joke-28",
+      "text": "A SQL query walks up to two tables: \"Can I join you?\" They say no. It's Malört night."
+    },
+    {
+      "id": "joke-29",
+      "text": "Malört pairs well with bad news, layoffs and the Bears' offense."
+    },
+    {
+      "id": "joke-30",
+      "text": "The only thing harder to swallow than Malört is your sprint estimate."
+    },
+    {
+      "id": "joke-31",
+      "text": "Crypto bros and Malört: both promise a wild ride, both leave you on the floor."
+    },
+    {
+      "id": "joke-32",
+      "text": "A Midwest goodbye takes 45 minutes. A Malört goodbye takes one sip."
+    },
+    {
+      "id": "joke-33",
+      "text": "Malört fact: it pairs well with fish, cheese and a signed apology."
+    },
+    {
+      "id": "joke-34",
+      "text": "Malört fact: there's no wrong glass for it. There's only a wrong decision."
+    },
+    {
+      "id": "joke-35",
+      "text": "Tasting notes: grapefruit, gasoline, a screen door, a letter from the city."
+    },
+    {
+      "id": "joke-36",
+      "text": "The first sip is free. Your face pays for it."
+    },
+    {
+      "id": "joke-37",
+      "text": "A sommelier tried Malört once. He does drywall now."
+    },
+    {
+      "id": "joke-38",
+      "text": "Malört isn't a taste you acquire. It acquires you, like a parking ticket."
+    },
+    {
+      "id": "joke-39",
+      "text": "Somebody ordered Malört on the rocks. We gave him rocks."
+    },
+    {
+      "id": "joke-40",
+      "text": "You can clean a grill with Malört. The grill files a complaint."
+    },
+    {
+      "id": "joke-41",
+      "text": "Two guys split a shot of Malört. They're in arbitration now."
+    },
+    {
+      "id": "joke-42",
+      "text": "Malört doesn't have notes. It has allegations."
+    },
+    {
+      "id": "joke-43",
+      "text": "They say Malört builds character. It's always the same character, and he's mad."
+    },
+    {
+      "id": "joke-44",
+      "text": "Have a shot of Malört before a meeting. Nobody asks you follow-up questions."
+    },
+    {
+      "id": "joke-45",
+      "text": "Malört is the only drink that makes the chaser feel guilty."
+    },
+    {
+      "id": "joke-46",
+      "text": "Nobody sips Malört twice. The second sip is litigation."
+    },
+    {
+      "id": "joke-47",
+      "text": "Chicago parking, rule one: the lawn chair is the law."
+    },
+    {
+      "id": "joke-48",
+      "text": "Potholes in Chicago don't get repaired. They get names."
+    },
+    {
+      "id": "joke-49",
+      "text": "Lake effect is when it snows on your plans specifically."
+    },
+    {
+      "id": "joke-50",
+      "text": "In Chicago the wind doesn't blow. It has opinions."
+    },
+    {
+      "id": "joke-51",
+      "text": "A Chicago handshake is an Old Style, a shot of Malört and a missed Monday."
+    },
+    {
+      "id": "joke-52",
+      "text": "The Blue Line is five minutes away. It's always been five minutes away."
+    },
+    {
+      "id": "joke-53",
+      "text": "Tavern-style pizza gets cut in squares so everybody can fight over the middle."
+    },
+    {
+      "id": "joke-54",
+      "text": "Midwesterners don't say goodbye. They say \"welp\" and sit back down."
+    },
+    {
+      "id": "joke-55",
+      "text": "\"Ope\" is Midwestern for \"I've hit you with a cart and I'd like us to move on.\""
+    },
+    {
+      "id": "joke-56",
+      "text": "Ohio is what happens when nobody picks a channel."
+    },
+    {
+      "id": "joke-57",
+      "text": "A hotdish is a casserole with a union card."
+    },
+    {
+      "id": "joke-58",
+      "text": "Ranch is a beverage in four states. We don't serve those states."
+    },
+    {
+      "id": "joke-59",
+      "text": "There are nine kinds of Midwestern passive aggression, and all of them are \"interesting\"."
+    },
+    {
+      "id": "joke-60",
+      "text": "My uncle would've moved to Florida by now, but he just sealed the driveway."
+    },
+    {
+      "id": "joke-61",
+      "text": "There are two hard problems in computer science: naming things, cache invalidation and walking a straight line."
+    },
+    {
+      "id": "joke-62",
+      "text": "A null pointer walks into a bar. Nobody can tell you what happened next."
+    },
+    {
+      "id": "joke-63",
+      "text": "A bar walks into a race condition. No, wait."
+    },
+    {
+      "id": "joke-64",
+      "text": "A regex walks into a bar, a car, a jar and most of a guitar."
+    },
+    {
+      "id": "joke-65",
+      "text": "A YAML file walks into a bar two spaces too far and the whole building stops working."
+    },
+    {
+      "id": "joke-66",
+      "text": "The semicolon went missing at last call. We found it holding up somebody else's loop."
+    },
+    {
+      "id": "joke-67",
+      "text": "I asked the junior what recursion was. He asked the junior."
+    },
+    {
+      "id": "joke-68",
+      "text": "Git blame is a bar fight with timestamps."
+    },
+    {
+      "id": "joke-69",
+      "text": "Your linter walked out. It left a note with 340 problems."
+    },
+    {
+      "id": "joke-70",
+      "text": "A microservice walks into a bar. The bartender's down. The bar is fine."
+    },
+    {
+      "id": "joke-71",
+      "text": "Technical debt is a bar tab. You don't remember ordering half of it."
+    },
+    {
+      "id": "joke-72",
+      "text": "\"Works on my machine\" is also what my uncle says about his boat."
+    },
+    {
+      "id": "joke-73",
+      "text": "Everything went down for an hour. The whole bar agreed it was DNS. It was DNS."
+    },
+    {
+      "id": "joke-74",
+      "text": "A timezone walks into a bar yesterday."
+    },
+    {
+      "id": "joke-75",
+      "text": "Nobody reads the docs. The docs know. The docs have started drinking."
+    },
+    {
+      "id": "joke-76",
+      "text": "An agile coach walks into a bar. Fifteen minutes later everybody's still standing."
+    },
+    {
+      "id": "joke-77",
+      "text": "There's a bug in production and a bug in my drink. Only one of them has an owner."
+    },
+    {
+      "id": "joke-78",
+      "text": "Somebody wrote TODO on the bathroom wall in 2016. It's load-bearing now."
+    },
+    {
+      "id": "joke-79",
+      "text": "Kubernetes is Greek for \"we had one server and we were happy\"."
+    },
+    {
+      "id": "joke-80",
+      "text": "The database wouldn't commit. Neither would my cousin."
+    },
+    {
+      "id": "joke-81",
+      "text": "CSS is easy. You say where things go, and then they go somewhere else."
+    },
+    {
+      "id": "joke-82",
+      "text": "An algorithm is what you call it when nobody remembers why it works."
+    },
+    {
+      "id": "joke-83",
+      "text": "I put the app in dark mode. Now neither of us can see what's wrong with it."
+    },
+    {
+      "id": "joke-84",
+      "text": "A dependency walks into a bar with 1,400 friends. One of them steals the register."
+    },
+    {
+      "id": "joke-85",
+      "text": "Five nines of uptime. We never said they were in a row."
+    },
+    {
+      "id": "joke-86",
+      "text": "The standup ran forty minutes. Two people sat down. One was never seen again."
+    },
+    {
+      "id": "joke-87",
+      "text": "A man came in, ordered nothing and left a tip. Best customer we've ever had."
+    },
+    {
+      "id": "joke-88",
+      "text": "The sign says \"No dancing\". Nobody had tried until the sign."
+    },
+    {
+      "id": "joke-89",
+      "text": "We have two bathrooms: the one that's broken and the one you should've left alone."
+    },
+    {
+      "id": "joke-90",
+      "text": "The pickled eggs went in the jar in 1987. Nobody's added any. The number goes up."
+    },
+    {
+      "id": "joke-91",
+      "text": "The jukebox takes requests. It just doesn't take yours."
+    },
+    {
+      "id": "joke-92",
+      "text": "Somebody left a tooth on the bar. Three people claimed it."
+    },
+    {
+      "id": "joke-93",
+      "text": "Free advice with every drink. You get what you pay for."
+    },
+    {
+      "id": "joke-94",
+      "text": "We ran out of limes in March. It's been quieter."
+    },
+    {
+      "id": "joke-95",
+      "text": "The dartboard's been up nine years, and the wall has more holes."
+    },
+    {
+      "id": "joke-96",
+      "text": "Happy hour is four to six. The other twenty-two are what you'd expect."
+    },
+    {
+      "id": "joke-97",
+      "text": "A duck walks into a bar. We let him stay. He tips."
+    },
+    {
+      "id": "joke-98",
+      "text": "Trivia night got cancelled. Nobody knew when it was."
+    },
+    {
+      "id": "joke-99",
+      "text": "The regular on stool three hasn't moved since Thursday. We think he's a coat."
+    },
+    {
+      "id": "joke-100",
+      "text": "Cash only. The ATM charges four dollars and calls you buddy."
+    },
+    {
+      "id": "joke-101",
+      "text": "Karaoke's Tuesday. The cops know. They're bringing a track."
+    },
+    {
+      "id": "joke-102",
+      "text": "The ceiling has a stain shaped like Ohio. It's extra to sit under it."
+    },
+    {
+      "id": "joke-103",
+      "text": "Your dad was in earlier. He fixed the door. He didn't say anything about you."
+    },
+    {
+      "id": "joke-104",
+      "text": "My dad taught me to swim by explaining the mortgage near a lake."
+    },
+    {
+      "id": "joke-105",
+      "text": "Your dad's idea of a code review is turning the lights off on his way out."
+    },
+    {
+      "id": "joke-106",
+      "text": "A dad can hear a thermostat move from two states away."
+    },
+    {
+      "id": "joke-107",
+      "text": "Nobody's ever beaten their dad to the check. Some have lost fingers."
+    },
+    {
+      "id": "joke-108",
+      "text": "\"Let's circle back\" is corporate for \"I've left the building\"."
+    },
+    {
+      "id": "joke-109",
+      "text": "The meeting could've been an email. The email could've been nothing."
+    },
+    {
+      "id": "joke-110",
+      "text": "Nobody has ever touched base and enjoyed it."
+    },
+    {
+      "id": "joke-111",
+      "text": "HR started a wellness program. Step one is a webinar. There is no step two."
+    },
+    {
+      "id": "joke-112",
+      "text": "The open office was designed by a man with a door."
+    },
+    {
+      "id": "joke-113",
+      "text": "We're like a family here. Somebody owes somebody money and nobody talks about the boat."
+    },
+    {
+      "id": "joke-114",
+      "text": "Synergy is two departments losing the same file."
+    },
+    {
+      "id": "joke-115",
+      "text": "The printer smells fear. It also smells like toner and lies."
+    },
+    {
+      "id": "joke-116",
+      "text": "You can't un-ring a bell. You also can't un-drink this. We've had people try both."
+    },
+    {
+      "id": "joke-117",
+      "text": "Gary bought a round once. There's a plaque."
+    },
+    {
+      "id": "joke-118",
+      "text": "Gary says he invented the stool. Nobody's checked."
+    },
+    {
+      "id": "joke-119",
+      "text": "If you're reading this, you're not working. We respect it."
+    }
+  ]
+}

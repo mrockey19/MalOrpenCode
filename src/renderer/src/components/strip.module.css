@@ -1,0 +1,40 @@
+.strip {
+  grid-area: strip;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px 0 14px;
+  border-bottom: 1px solid var(--line);
+  background: var(--strip);
+  -webkit-app-region: drag;
+}
+
+/* Room for the Mac's close, minimize and zoom buttons. */
+.strip[data-platform='mac'] {
+  padding-left: 84px;
+}
+
+.fold {
+  display: grid;
+  place-items: center;
+  width: 28px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--text-dim);
+  cursor: pointer;
+  -webkit-app-region: no-drag;
+}
+
+.fold:hover:not(:disabled) {
+  background: color-mix(in srgb, var(--text) 8%, transparent);
+  color: var(--text);
+}
+
+.fold:disabled {
+  opacity: 0.45;
+  cursor: default;
+}

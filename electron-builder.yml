@@ -1,0 +1,46 @@
+# How `pnpm dist` packages MalÖrpenCode: an unsigned (ad-hoc) Apple silicon app for this Mac only.
+appId: dev.rockey.openlort
+# The bundle and its executable are in plain letters; assets/mac holds the name macOS shows, with
+# its Ö. macOS uses it only while the plain display name matches the bundle's file name.
+productName: MalOrpenCode
+directories:
+  output: dist
+files:
+  - out/**/*
+  - '!out/**/*.map'
+  - package.json
+extraResources:
+  - from: assets/mac/en.lproj
+    to: en.lproj
+asar: true
+asarUnpack:
+  # Claude Code runs as a program of its own, which can't start from inside the archive.
+  - node_modules/@anthropic-ai/claude-agent-sdk-darwin-arm64/**
+  # The terminal's native module and its spawn-helper program.
+  - node_modules/node-pty/**
+# node-pty ships a prebuilt Node-API module for Apple silicon, so nothing is compiled.
+npmRebuild: false
+electronFuses:
+  runAsNode: false
+  enableNodeOptionsEnvironmentVariable: false
+  enableNodeCliInspectArguments: false
+  enableEmbeddedAsarIntegrityValidation: true
+  onlyLoadAppFromAsar: true
+  resetAdHocDarwinSignature: true
+mac:
+  target:
+    - target: dir
+      arch: arm64
+  icon: dist/icon/icon.png
+  category: public.app-category.developer-tools
+  identity: '-'
+  # Claude Code stays as Anthropic published it, under Anthropic's own signature: our seal covers it
+  # as a file. scripts/check-packaged-claude.ts compares it with npm's.
+  signIgnore:
+    - /claude-agent-sdk-darwin-arm64/claude$
+  hardenedRuntime: false
+  gatekeeperAssess: false
+  extendInfo:
+    CFBundleDisplayName: MalOrpenCode
+    LSHasLocalizedDisplayName: true
+publish: null

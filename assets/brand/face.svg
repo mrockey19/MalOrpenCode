@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="The Lört Face">
+  <circle cx="60" cy="62" r="50" fill="#E9B54A" stroke="#17130F" stroke-width="7"/>
+  <path d="M28 38 L50 46" stroke="#17130F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M92 38 L70 46" stroke="#17130F" stroke-width="6" stroke-linecap="round"/>
+  <path d="M32 54 L48 60 L32 66" fill="none" stroke="#17130F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M88 54 L72 60 L88 66" fill="none" stroke="#17130F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33 88 L41 80 L49 88 L57 80 L65 88 L73 80 L81 88 L88 82" fill="none" stroke="#17130F" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M101 16 C107 26 108 31 101 34 C94 31 95 26 101 16 Z" fill="#FBF6EC" stroke="#17130F" stroke-width="3.5"/>
+</svg>

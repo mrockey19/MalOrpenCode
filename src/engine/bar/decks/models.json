@@ -1,0 +1,30 @@
+{
+  "deck": "models",
+  "title": "Model picker",
+  "lines": [
+    {
+      "id": "fable",
+      "text": "Top Shelf"
+    },
+    {
+      "id": "opus",
+      "text": "Call drink"
+    },
+    {
+      "id": "sonnet",
+      "text": "Well"
+    },
+    {
+      "id": "haiku",
+      "text": "Shot of the day"
+    },
+    {
+      "id": "your-dad",
+      "text": "Your Dad (deprecated)"
+    },
+    {
+      "id": "your-dad-picked",
+      "text": "He left. Pick another."
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "deck": "taglines",
+  "title": "Splash and title-bar taglines",
+  "lines": [
+    {
+      "id": "tagline-01",
+      "text": "Turn your face inside out."
+    },
+    {
+      "id": "tagline-02",
+      "text": "Notes of wet cardboard and your father's silence."
+    },
+    {
+      "id": "tagline-03",
+      "text": "The second one's your fault."
+    },
+    {
+      "id": "tagline-04",
+      "text": "Call your dad. Then push to main."
+    },
+    {
+      "id": "tagline-05",
+      "text": "Persevere."
+    },
+    {
+      "id": "tagline-06",
+      "text": "Code like nobody's sober."
+    },
+    {
+      "id": "tagline-07",
+      "text": "Bitter by design."
+    },
+    {
+      "id": "tagline-08",
+      "text": "Now with 30% more regret."
+    },
+    {
+      "id": "tagline-09",
+      "text": "Ship it. Then drink about it."
+    },
+    {
+      "id": "tagline-10",
+      "text": "Kick your codebase in the balls."
+    },
+    {
+      "id": "tagline-11",
+      "text": "Not a harness for most people."
+    },
+    {
+      "id": "tagline-12",
+      "text": "Pairs well with nothing."
+    }
+  ]
+}

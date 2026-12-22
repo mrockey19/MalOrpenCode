@@ -1,0 +1,3 @@
+/* The name macOS shows, in Finder, the Dock and the menu bar. The app's file keeps plain letters. */
+CFBundleDisplayName = "MalÖrpenCode";
+CFBundleName = "MalÖrpenCode";

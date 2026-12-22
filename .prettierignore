@@ -1,0 +1,9 @@
+node_modules
+.claude
+out
+out-test
+dist
+test-results
+playwright-report
+pnpm-lock.yaml
+tests/fixtures/engine/*.ts

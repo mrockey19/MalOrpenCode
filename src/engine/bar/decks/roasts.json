@@ -1,0 +1,362 @@
+{
+  "deck": "roasts",
+  "title": "The Bartender's fixed roasts",
+  "lines": [
+    {
+      "id": "roast-01",
+      "text": "Your commit history reads like a ransom note written in crayon."
+    },
+    {
+      "id": "roast-02",
+      "text": "You named it \"thing2.\" There was a \"thing1.\" God help us both."
+    },
+    {
+      "id": "roast-03",
+      "text": "You deploy on Fridays like you've never once been punished for anything."
+    },
+    {
+      "id": "roast-04",
+      "text": "This function is longer than a Bears rebuild."
+    },
+    {
+      "id": "roast-05",
+      "text": "Your tests pass the way the Red Line runs: sometimes, never when it matters."
+    },
+    {
+      "id": "roast-06",
+      "text": "Your error handling is a prayer wrapped in curly braces."
+    },
+    {
+      "id": "roast-07",
+      "text": "Your architecture diagram is two raccoons fighting over a bagel."
+    },
+    {
+      "id": "roast-08",
+      "text": "You force-push like you're settling a bar bet with God."
+    },
+    {
+      "id": "roast-09",
+      "text": "You're a walking merge conflict, and I say that with love."
+    },
+    {
+      "id": "roast-10",
+      "text": "You've been \"almost done\" since the Cubs won the Series."
+    },
+    {
+      "id": "roast-11",
+      "text": "Your codebase has the structural integrity of a Jell-O shot."
+    },
+    {
+      "id": "roast-12",
+      "text": "I've had better specs scrawled on a bar napkin. In ketchup."
+    },
+    {
+      "id": "roast-13",
+      "text": "You debug like someone hunting for their keys while holding their keys."
+    },
+    {
+      "id": "roast-14",
+      "text": "Your pull request is so big it has its own ZIP code."
+    },
+    {
+      "id": "roast-15",
+      "text": "Bold of you to call that a \"quick fix\"."
+    },
+    {
+      "id": "roast-16",
+      "text": "Look at you, renaming things instead of fixing them."
+    },
+    {
+      "id": "roast-17",
+      "text": "God bless you, you beautiful dumpster fire of a genius."
+    },
+    {
+      "id": "roast-18",
+      "text": "Your variable names look like a cat walked home across the keyboard."
+    },
+    {
+      "id": "roast-19",
+      "text": "You've got more branches than the parks department, and fewer of them are alive."
+    },
+    {
+      "id": "roast-20",
+      "text": "Your code has comments the way a crime scene has chalk."
+    },
+    {
+      "id": "roast-21",
+      "text": "You wrote a helper for the helper. Who hurt you."
+    },
+    {
+      "id": "roast-22",
+      "text": "Your README says \"easy setup\". So did my old landlord."
+    },
+    {
+      "id": "roast-23",
+      "text": "You refactor like a guy straightening the good chairs on a sinking patio."
+    },
+    {
+      "id": "roast-24",
+      "text": "I've seen cleaner merges on the Dan Ryan at five o'clock."
+    },
+    {
+      "id": "roast-25",
+      "text": "You copy and paste like you're paid by the pound."
+    },
+    {
+      "id": "roast-26",
+      "text": "Your CSS is held up by z-index 9999 and fear."
+    },
+    {
+      "id": "roast-27",
+      "text": "You catch exceptions the way I catch colds: all of them, and I don't tell anyone."
+    },
+    {
+      "id": "roast-28",
+      "text": "That's not a workaround. That's a second problem with a name tag."
+    },
+    {
+      "id": "roast-29",
+      "text": "You've got a node_modules older than my truck."
+    },
+    {
+      "id": "roast-30",
+      "text": "Your commit messages are shrugs with a hash on the end."
+    },
+    {
+      "id": "roast-31",
+      "text": "You log everything and read nothing. That's not debugging. That's a diary."
+    },
+    {
+      "id": "roast-32",
+      "text": "Your function takes nine arguments. So does Thanksgiving at your house."
+    },
+    {
+      "id": "roast-33",
+      "text": "You said \"it's just a small change\". I poured a second one right then."
+    },
+    {
+      "id": "roast-34",
+      "text": "You test the way you tip: rarely, and only when somebody's watching."
+    },
+    {
+      "id": "roast-35",
+      "text": "The last person who understood this file was you, and you've left us too."
+    },
+    {
+      "id": "roast-36",
+      "text": "Your types are \"any\", your plans are \"soon\" and your dad's proud of your brother."
+    },
+    {
+      "id": "roast-37",
+      "text": "You've been staring at that error like it's going to apologize."
+    },
+    {
+      "id": "roast-38",
+      "text": "I've seen spaghetti with better separation of concerns."
+    },
+    {
+      "id": "roast-39",
+      "text": "You ask for help like you're doing me a favor."
+    },
+    {
+      "id": "roast-40",
+      "text": "This repo has three config files that disagree. So does your family."
+    },
+    {
+      "id": "roast-41",
+      "text": "You named a branch \"final\". Then \"final-2\". I was there. I wept."
+    },
+    {
+      "id": "roast-42",
+      "text": "You comment code out like you're coming back for it. You're not. Nobody does."
+    },
+    {
+      "id": "roast-43",
+      "text": "Your folder structure is a junk drawer with a build step."
+    },
+    {
+      "id": "roast-44",
+      "text": "You write code like you're being chased."
+    },
+    {
+      "id": "roast-45",
+      "text": "Your regex works. Nobody knows why. Don't move."
+    },
+    {
+      "id": "roast-46",
+      "text": "You said it was temporary. It has seniority now."
+    },
+    {
+      "id": "roast-47",
+      "text": "I've had bar tabs with better documentation."
+    },
+    {
+      "id": "roast-48",
+      "text": "You use a framework for that the way people take a truck to buy one onion."
+    },
+    {
+      "id": "roast-49",
+      "text": "You read the error out loud again, slower, like it was the error's fault."
+    },
+    {
+      "id": "roast-50",
+      "text": "You're one missing bracket away from a career in drywall."
+    },
+    {
+      "id": "roast-51",
+      "text": "You've got strong opinions on tabs for someone who can't close one."
+    },
+    {
+      "id": "roast-52",
+      "text": "Your code has more side effects than this drink."
+    },
+    {
+      "id": "roast-53",
+      "text": "You write loops like a guy looking for parking."
+    },
+    {
+      "id": "roast-54",
+      "text": "You opened the docs, nodded and closed them. I saw the whole thing."
+    },
+    {
+      "id": "roast-55",
+      "text": "You've got a real talent for finding the one button that breaks it."
+    },
+    {
+      "id": "roast-56",
+      "text": "I asked your code a simple question. It imported something."
+    },
+    {
+      "id": "roast-57",
+      "text": "Your naming convention is two conventions and a grudge."
+    },
+    {
+      "id": "roast-58",
+      "text": "You'd get lost in a one-file project."
+    },
+    {
+      "id": "roast-59",
+      "text": "Half your functions are apologizing for the other half."
+    },
+    {
+      "id": "roast-60",
+      "text": "You don't have legacy code. You have evidence."
+    },
+    {
+      "id": "roast-61",
+      "text": "You optimize things nobody runs. It's sweet, like waxing a canoe in January."
+    },
+    {
+      "id": "roast-62",
+      "text": "Your backlog has a backlog. It's got a little hat on."
+    },
+    {
+      "id": "roast-63",
+      "text": "You treat warnings the way I treat the check engine light. We're both walking soon."
+    },
+    {
+      "id": "roast-64",
+      "text": "You've explained this bug to three people and a duck. The duck left."
+    },
+    {
+      "id": "roast-65",
+      "text": "Your dad asked what you do. I said computers. He said \"still?\""
+    },
+    {
+      "id": "roast-66",
+      "text": "You had one job. You made it a monorepo."
+    },
+    {
+      "id": "roast-67",
+      "text": "You estimate like a guy ordering for the table four beers in."
+    },
+    {
+      "id": "roast-68",
+      "text": "Your error says \"something went wrong\". Brother, we can see that."
+    },
+    {
+      "id": "roast-69",
+      "text": "You write tests the way people floss: right before somebody checks."
+    },
+    {
+      "id": "roast-70",
+      "text": "That's a bold use of \"else\"."
+    },
+    {
+      "id": "roast-71",
+      "text": "Your code reads like directions from a guy who says \"you can't miss it\"."
+    },
+    {
+      "id": "roast-72",
+      "text": "You call yourself full stack. It's a stack of something."
+    },
+    {
+      "id": "roast-73",
+      "text": "If your code were a bar, this place would feel better about itself."
+    },
+    {
+      "id": "roast-74",
+      "text": "You said \"I'll remember what this does\". You didn't. None of us did."
+    },
+    {
+      "id": "roast-75",
+      "text": "You're the reason there's a sign."
+    },
+    {
+      "id": "roast-76",
+      "text": "Your git history has a chapter called \"please\"."
+    },
+    {
+      "id": "roast-77",
+      "text": "You've got the instincts of a raccoon and none of the follow-through."
+    },
+    {
+      "id": "roast-78",
+      "text": "I've watched you scroll past the answer twice now."
+    },
+    {
+      "id": "roast-79",
+      "text": "You debug by changing things until it's somebody else's problem."
+    },
+    {
+      "id": "roast-80",
+      "text": "You've got a config flag for whether the config is on."
+    },
+    {
+      "id": "roast-81",
+      "text": "You did it the hard way, then the wrong way, then asked me."
+    },
+    {
+      "id": "roast-82",
+      "text": "I'd trust you with my drink. Not with a migration."
+    },
+    {
+      "id": "roast-83",
+      "text": "You keep saying \"should work\". So does the jukebox."
+    },
+    {
+      "id": "roast-84",
+      "text": "Gary's never touched a computer and he winced at that."
+    },
+    {
+      "id": "roast-85",
+      "text": "You're not stuck. You're parked."
+    },
+    {
+      "id": "roast-86",
+      "text": "You've got a plan the way a pigeon's got a plan."
+    },
+    {
+      "id": "roast-87",
+      "text": "I've seen you fix that before. It didn't take."
+    },
+    {
+      "id": "roast-88",
+      "text": "Your code's got charm. That's what we say about basements."
+    },
+    {
+      "id": "roast-89",
+      "text": "Honestly? That last part was good. Don't let it happen again."
+    }
+  ]
+}

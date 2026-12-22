@@ -1,0 +1,185 @@
+/*
+ * What drinking does to the conversation's look. Only items that aren't a sober zone take these:
+ * approval and question cards, Stop lines and real errors never sway, blur or dim.
+ */
+.item {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.lit {
+  animation: sway-lit 7s ease-in-out infinite;
+}
+
+.hammered,
+.blackout {
+  animation: sway-hammered 4.5s ease-in-out infinite;
+  /* Double vision: a ghost of every line, a little to the side. */
+  text-shadow: 4px 2px 1px color-mix(in srgb, var(--text) 28%, transparent);
+}
+
+.blackout {
+  filter: blur(0.6px);
+}
+
+.hungover {
+  filter: brightness(0.62);
+}
+
+/* Sober zones sit above the Blackout vignette. */
+.sober {
+  position: relative;
+  z-index: 1;
+}
+
+@keyframes sway-lit {
+  0%,
+  100% {
+    transform: rotate(-0.35deg) translateX(-2px);
+  }
+  50% {
+    transform: rotate(0.35deg) translateX(2px);
+  }
+}
+
+@keyframes sway-hammered {
+  0%,
+  100% {
+    transform: rotate(-0.9deg) translateX(-4px);
+  }
+  50% {
+    transform: rotate(0.9deg) translateX(4px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lit,
+  .hammered,
+  .blackout {
+    animation: none;
+    transform: rotate(-0.6deg);
+  }
+}
+
+/* At Blackout the edges of the conversation go dark; the items still draw above it. */
+.vignette {
+  box-shadow: inset 0 0 140px 50px rgba(0, 0, 0, 0.7);
+}
+
+/* The message box while he's Hammered: the text sways a little. What is sent is what was typed. */
+.drunkBox {
+  animation: sway-box 3.5s ease-in-out infinite;
+}
+
+@keyframes sway-box {
+  0%,
+  100% {
+    text-indent: 0;
+  }
+  50% {
+    text-indent: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .drunkBox {
+    animation: none;
+  }
+}
+
+/* A shot poured just now: the bottle slides in and gets knocked back. A drip's is smaller. */
+.pourFresh,
+.dripFresh {
+  display: inline-flex;
+  animation: knock-back 1.1s ease-out 1;
+  transform-origin: 50% 80%;
+}
+
+.dripFresh {
+  animation-duration: 0.7s;
+}
+
+@keyframes knock-back {
+  0% {
+    transform: translateX(-40px) rotate(0deg);
+    opacity: 0;
+  }
+  45% {
+    transform: translateX(0) rotate(0deg);
+    opacity: 1;
+  }
+  75% {
+    transform: translateY(-6px) rotate(-70deg);
+  }
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pourFresh,
+  .dripFresh {
+    animation: none;
+  }
+}
+
+/* Malört spilled on the sidebar: it fades over ten minutes, or a click wipes it. */
+.spills {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.spill {
+  position: absolute;
+  border: none;
+  padding: 0;
+  border-radius: 46% 54% 60% 40% / 50% 42% 58% 50%;
+  background: radial-gradient(
+    circle at 40% 40%,
+    color-mix(in srgb, var(--shot) 45%, transparent),
+    color-mix(in srgb, var(--accent) 22%, transparent) 60%,
+    transparent 72%
+  );
+  pointer-events: auto;
+  cursor: pointer;
+  animation: spill-fade 600s linear forwards;
+}
+
+@keyframes spill-fade {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* The Lört Face, in the corner, when a tool fails. */
+.face {
+  position: fixed;
+  left: 16px;
+  bottom: 16px;
+  z-index: 30;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 14px 8px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+  color: var(--text);
+  font: 600 13px/1.3 var(--font-cond);
+  letter-spacing: 0.5px;
+  animation: face-in 0.25s ease-out;
+  pointer-events: none;
+}
+
+@keyframes face-in {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "deck": "receipt",
+  "title": "Bar tab receipt",
+  "lines": [
+    {
+      "id": "header",
+      "text": "THE {APP} TAVERN"
+    },
+    {
+      "id": "place",
+      "text": "Chicago-ish, IL"
+    },
+    {
+      "id": "title",
+      "text": "{title}"
+    },
+    {
+      "id": "shots",
+      "text": "Shots {shots}"
+    },
+    {
+      "id": "tokens",
+      "text": "Tokens {tokens}"
+    },
+    {
+      "id": "time",
+      "text": "Time {minutes} min"
+    },
+    {
+      "id": "stops",
+      "text": "Stops {stops}"
+    },
+    {
+      "id": "dignity",
+      "text": "Dignity {dignity}"
+    },
+    {
+      "id": "tip",
+      "text": "TIP?"
+    },
+    {
+      "id": "tip-15",
+      "text": "15%"
+    },
+    {
+      "id": "tip-20",
+      "text": "20%"
+    },
+    {
+      "id": "tip-watch",
+      "text": "your dad's watch"
+    },
+    {
+      "id": "fine-print",
+      "text": "(nothing is charged. ever.)"
+    }
+  ]
+}

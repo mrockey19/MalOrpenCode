@@ -1,0 +1,30 @@
+{
+  "deck": "title-suffixes",
+  "title": "Session title suffixes",
+  "lines": [
+    {
+      "id": "suffix-01",
+      "text": "(again)"
+    },
+    {
+      "id": "suffix-02",
+      "text": "(for real this time)"
+    },
+    {
+      "id": "suffix-03",
+      "text": "(it's fine)"
+    },
+    {
+      "id": "suffix-04",
+      "text": "(do not touch)"
+    },
+    {
+      "id": "suffix-05",
+      "text": "(2 a.m. edition)"
+    },
+    {
+      "id": "suffix-06",
+      "text": "(allegedly)"
+    }
+  ]
+}

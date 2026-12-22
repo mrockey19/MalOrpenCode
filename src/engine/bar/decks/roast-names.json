@@ -1,0 +1,86 @@
+{
+  "deck": "roast-names",
+  "title": "Project roast-names",
+  "lines": [
+    {
+      "id": "name-01",
+      "text": "{name} (nobody asked)"
+    },
+    {
+      "id": "name-02",
+      "text": "{name}-final-FINAL-v2"
+    },
+    {
+      "id": "name-03",
+      "text": "{name}, but worse"
+    },
+    {
+      "id": "name-04",
+      "text": "Yet another {name} you won't finish"
+    },
+    {
+      "id": "name-05",
+      "text": "{name} (we don't talk about it)"
+    },
+    {
+      "id": "name-06",
+      "text": "{name}: The Regret Edition"
+    },
+    {
+      "id": "name-07",
+      "text": "{name} (works on my machine)"
+    },
+    {
+      "id": "name-08",
+      "text": "{name}.exe has stopped working"
+    },
+    {
+      "id": "name-09",
+      "text": "Definitely Not Abandoned: {name}"
+    },
+    {
+      "id": "name-10",
+      "text": "{name} feat. Your Dad"
+    },
+    {
+      "id": "name-11",
+      "text": "{name}, Malört-flavored"
+    },
+    {
+      "id": "name-12",
+      "text": "{name} (side project #47)"
+    },
+    {
+      "id": "name-13",
+      "text": "{name} (a cry for help)"
+    },
+    {
+      "id": "name-14",
+      "text": "{name}: Electric Boogaloo"
+    },
+    {
+      "id": "name-15",
+      "text": "My First {name}"
+    },
+    {
+      "id": "name-16",
+      "text": "{name} (do not open)"
+    },
+    {
+      "id": "name-17",
+      "text": "Untitled {name} Disaster"
+    },
+    {
+      "id": "name-18",
+      "text": "{name}: the bitter end"
+    },
+    {
+      "id": "name-19",
+      "text": "{name} (copy) (copy) (2)"
+    },
+    {
+      "id": "name-20",
+      "text": "{name}, but it's 2 a.m."
+    }
+  ]
+}

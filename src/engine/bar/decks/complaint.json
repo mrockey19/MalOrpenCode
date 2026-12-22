@@ -1,0 +1,18 @@
+{
+  "deck": "complaint",
+  "title": "Complaint form",
+  "lines": [
+    {
+      "id": "title",
+      "text": "File a complaint"
+    },
+    {
+      "id": "placeholder",
+      "text": "Tell us everything. We won't read it."
+    },
+    {
+      "id": "button",
+      "text": "Shred it"
+    }
+  ]
+}

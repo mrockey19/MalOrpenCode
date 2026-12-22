@@ -1,0 +1,22 @@
+{
+  "deck": "flavor",
+  "title": "Flavor lines on the app's own confirms",
+  "lines": [
+    {
+      "id": "revert-file",
+      "text": "Revert this file? Like spitting the shot back in the glass."
+    },
+    {
+      "id": "rewind-files",
+      "text": "Rewind Claude's edits to here? It's not time travel. It's denial."
+    },
+    {
+      "id": "delete-session",
+      "text": "Delete this session from {app}? Claude Code keeps its own copy. So will your conscience."
+    },
+    {
+      "id": "archive-session",
+      "text": "Archive this session? Out of sight, still on your tab."
+    }
+  ]
+}

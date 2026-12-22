@@ -1,0 +1,106 @@
+/* What hangs in the bar. Nothing here takes a click, and only opacity ever animates. */
+.lights {
+  position: absolute;
+  inset: 0 56px 0 128px;
+  overflow: hidden;
+  pointer-events: none;
+  /* The strip under them is what drags the window. */
+  -webkit-app-region: none;
+}
+
+.lights svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.glow {
+  animation: twinkle 3.6s ease-in-out infinite;
+}
+
+.glow:nth-child(2) {
+  animation-delay: 1.2s;
+}
+
+.glow:nth-child(3) {
+  animation-delay: 2.4s;
+}
+
+@keyframes twinkle {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.35;
+  }
+}
+
+/* Hangs from the line over the left panel's footer, its neon laid over it so that it can fade. */
+.sign {
+  display: grid;
+  flex: none;
+  justify-content: center;
+  height: 60px;
+  border-top: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.sign > svg {
+  grid-area: 1 / 1;
+}
+
+.neon {
+  opacity: 0;
+  filter: drop-shadow(0 0 3px #ff6b7d);
+}
+
+.sign[data-lit='true'] .neon {
+  opacity: 1;
+}
+
+.neonText {
+  font: 600 16px var(--font-cond);
+  letter-spacing: 2.2px;
+}
+
+/* Fills the empty space it is given, which has to be big enough for the wall to show. */
+.room {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  container: screen / size;
+  pointer-events: none;
+}
+
+.over {
+  container-name: over;
+}
+
+.wall {
+  position: absolute;
+  inset: 34px 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: min(420px, 40cqw);
+}
+
+@container screen (width < 620px) or (height < 420px) {
+  .wall {
+    display: none;
+  }
+}
+
+/* As low as the lowest thing on the wall hangs. */
+@container over (width < 620px) or (height < 132px) {
+  .wall {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glow {
+    animation: none;
+  }
+}

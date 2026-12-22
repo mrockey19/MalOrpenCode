@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 40" role="img" aria-label="The Bartender">
+  <path d="M4 22 C10 8 24 10 32 18 C40 10 54 8 60 22 C52 18 44 22 32 24 C20 22 12 18 4 22 Z" fill="#17130F"/>
+  <path d="M20 30 L32 34 L44 30 L44 38 L32 35 L20 38 Z" fill="#C8302B" stroke="#17130F" stroke-width="2"/>
+</svg>

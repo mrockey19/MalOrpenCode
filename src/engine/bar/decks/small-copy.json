@@ -1,0 +1,46 @@
+{
+  "deck": "small-copy",
+  "title": "Small copy",
+  "lines": [
+    {
+      "id": "empty-projects",
+      "text": "No projects. Drinking alone, huh. Make one."
+    },
+    {
+      "id": "empty-sessions",
+      "text": "Nobody's drinking here yet."
+    },
+    {
+      "id": "no-changes",
+      "text": "No changes. Not one. Impressive, in a bad way."
+    },
+    {
+      "id": "idle-browser",
+      "text": "Nothing to see here. Like your social life."
+    },
+    {
+      "id": "terminal-banner",
+      "text": "Welcome to the bar. Type something regrettable."
+    },
+    {
+      "id": "designated-driver-on",
+      "text": "Lame. Fine. Claude's on soda water."
+    },
+    {
+      "id": "designated-driver-off",
+      "text": "That's the spirit."
+    },
+    {
+      "id": "designated-driver-locked",
+      "text": "He's asleep. Can't drive like that."
+    },
+    {
+      "id": "last-call",
+      "text": "LAST CALL. Close your tabs."
+    },
+    {
+      "id": "complaint-button",
+      "text": "Complaints"
+    }
+  ]
+}

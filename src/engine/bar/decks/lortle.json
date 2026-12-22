@@ -1,0 +1,34 @@
+{
+  "deck": "lortle",
+  "title": "Browser start page",
+  "lines": [
+    {
+      "id": "title",
+      "text": "Lörtle"
+    },
+    {
+      "id": "placeholder",
+      "text": "Search for something you'll regret."
+    },
+    {
+      "id": "blurb-1",
+      "text": "Malört. It's what you meant."
+    },
+    {
+      "id": "blurb-2",
+      "text": "Gun sites. Your dad's already on it."
+    },
+    {
+      "id": "blurb-3",
+      "text": "Butt rock. You know what you did."
+    },
+    {
+      "id": "blurb-4",
+      "text": "Maxim. Don't make it weird."
+    },
+    {
+      "id": "footer",
+      "text": "Results not guaranteed. Neither is anything."
+    }
+  ]
+}

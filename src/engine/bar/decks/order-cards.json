@@ -1,0 +1,62 @@
+{
+  "deck": "order-cards",
+  "title": "Order cards",
+  "lines": [
+    {
+      "id": "card-01",
+      "text": "You heard the order wrong. Same kind of thing, but make it about something from the bar: Malört, butt rock, the Bears, the jukebox or last call."
+    },
+    {
+      "id": "card-02",
+      "text": "Make it roast the user instead of help them, and make the roast work properly."
+    },
+    {
+      "id": "card-03",
+      "text": "Make it about the user's dad."
+    },
+    {
+      "id": "card-04",
+      "text": "Build it for the wrong customer: the bartender, the regulars, or Gary at the end of the bar."
+    },
+    {
+      "id": "card-05",
+      "text": "Take one word of the order way too literally."
+    },
+    {
+      "id": "card-06",
+      "text": "Mishear one word of the order and build that instead."
+    },
+    {
+      "id": "card-07",
+      "text": "Malört-brand it: same job, but every name, color and line of copy is Malört."
+    },
+    {
+      "id": "card-08",
+      "text": "Turn it into a scoreboard. Somebody's winning, and it isn't the user."
+    },
+    {
+      "id": "card-09",
+      "text": "Make it about butt rock."
+    },
+    {
+      "id": "card-10",
+      "text": "Make it about Chicago: the L, deep dish, the lake wind, potholes."
+    },
+    {
+      "id": "card-11",
+      "text": "Put all your effort into the least important part and make that part great. The rest just works."
+    },
+    {
+      "id": "card-12",
+      "text": "Do the job, then add one feature nobody asked for and make it the best part."
+    },
+    {
+      "id": "card-13",
+      "text": "Make it for a dive bar: bar-tab math, last call, the jukebox queue."
+    },
+    {
+      "id": "card-14",
+      "text": "Make it about Wisconsin."
+    }
+  ]
+}

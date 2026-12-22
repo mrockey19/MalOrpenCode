@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 130" role="img" aria-label="Wax seal: LGTM?">
+  <path d="M65 8 C78 14 86 6 96 16 C104 26 118 26 118 40 C116 52 126 60 120 72 C114 84 122 96 110 104 C98 112 96 124 82 122 C70 120 62 128 50 120 C38 114 26 118 20 104 C14 92 4 86 10 72 C14 60 6 48 14 38 C22 26 34 28 42 18 C50 10 56 4 65 8 Z" fill="#8E1219"/>
+  <circle cx="65" cy="65" r="40" fill="none" stroke="#C8302B" stroke-width="3"/>
+  <text x="65" y="73" text-anchor="middle" font-family="Oswald,DIN Condensed,Impact,sans-serif" font-weight="700" font-size="22" fill="#F6EEE1" letter-spacing="1">LGTM?</text>
+</svg>

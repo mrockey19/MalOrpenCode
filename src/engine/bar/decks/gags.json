@@ -1,0 +1,706 @@
+{
+  "deck": "gags",
+  "title": "\"Are you sure?\" gags",
+  "lines": [
+    {
+      "id": "gag-01",
+      "text": "Are you sure you want to click that? Your dad wouldn't.",
+      "buttons": [
+        {
+          "label": "Yes, I'm an adult",
+          "does": "go-ahead"
+        },
+        {
+          "label": "No, I'm scared",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-02",
+      "text": "You've clicked this before. It didn't help then either.",
+      "buttons": [
+        {
+          "label": "Click it harder",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Fine, don't",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-03",
+      "text": "That button is for professionals.",
+      "buttons": [
+        {
+          "label": "I'm a professional",
+          "does": "go-ahead"
+        },
+        {
+          "label": "I'm a fraud",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-04",
+      "text": "Bold move for somebody with your commit history.",
+      "buttons": [
+        {
+          "label": "Do it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Reconsider my life",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-05",
+      "text": "If this breaks, I'm telling everyone.",
+      "buttons": [
+        {
+          "label": "Tell them",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Please don't",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-06",
+      "text": "This click is non-refundable.",
+      "buttons": [
+        {
+          "label": "I accept",
+          "does": "go-ahead"
+        },
+        {
+          "label": "I'll walk",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-07",
+      "text": "Are you sure? Like, third-shot sure?",
+      "buttons": [
+        {
+          "label": "Yes, God help me",
+          "does": "go-ahead"
+        },
+        {
+          "label": "No",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-08",
+      "text": "The first click is hard to swallow. Persevere?",
+      "buttons": [
+        {
+          "label": "Persevere",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Spit it out",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-09",
+      "text": "Clicking that won't fix things with your father.",
+      "buttons": [
+        {
+          "label": "Click anyway",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Call dad",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-10",
+      "text": "This will taste like a mistake. Continue?",
+      "buttons": [
+        {
+          "label": "Continue",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Spit it out",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-11",
+      "text": "Clicking that sober? Gross.",
+      "buttons": [
+        {
+          "label": "Yes, gross",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Hold my beer",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-12",
+      "text": "The button says yes. The vibes say no.",
+      "buttons": [
+        {
+          "label": "Trust the button",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Trust the vibes",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-13",
+      "text": "The last guy who clicked this woke up in Wisconsin.",
+      "buttons": [
+        {
+          "label": "Click",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Never",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-14",
+      "text": "Ask your mom first.",
+      "buttons": [
+        {
+          "label": "She said yes",
+          "does": "go-ahead"
+        },
+        {
+          "label": "She said ask dad",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-15",
+      "text": "This button was fine until you showed up.",
+      "buttons": [
+        {
+          "label": "Press it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Leave it alone",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-16",
+      "text": "Press that and I'm adding it to your tab.",
+      "buttons": [
+        {
+          "label": "Add it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "I'm broke",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-17",
+      "text": "You've got a \"hold my beer\" look about you.",
+      "buttons": [
+        {
+          "label": "Hold it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Give it back",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-18",
+      "text": "That's a lot of confidence for someone with your test coverage.",
+      "buttons": [
+        {
+          "label": "Earned it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Fair point",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-19",
+      "text": "The button has asked not to be touched by you specifically.",
+      "buttons": [
+        {
+          "label": "Touch it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Respect that",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-20",
+      "text": "Did you read what that does? Be honest.",
+      "buttons": [
+        {
+          "label": "No, go",
+          "does": "go-ahead"
+        },
+        {
+          "label": "No, stop",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-21",
+      "text": "I'll do it, but I'm sighing the whole time.",
+      "buttons": [
+        {
+          "label": "Sigh away",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Never mind",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-22",
+      "text": "One click, or a long walk home thinking about it.",
+      "buttons": [
+        {
+          "label": "Click",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Walk",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-23",
+      "text": "Your dad's watching. He put the paper down for this.",
+      "buttons": [
+        {
+          "label": "Show him",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Not like this",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-24",
+      "text": "That's the button the health inspector asked about.",
+      "buttons": [
+        {
+          "label": "Press it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Wipe it down",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-25",
+      "text": "Ready? Breathe through your nose. It helps.",
+      "buttons": [
+        {
+          "label": "Down the hatch",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Put it back",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-26",
+      "text": "Say it back to me. What does this button do?",
+      "buttons": [
+        {
+          "label": "It does the thing",
+          "does": "go-ahead"
+        },
+        {
+          "label": "No idea",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-27",
+      "text": "The jukebox skipped when you reached for that. Omen?",
+      "buttons": [
+        {
+          "label": "Ignore it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Omen",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-28",
+      "text": "I've seen better decisions made in the ice machine.",
+      "buttons": [
+        {
+          "label": "This one's mine",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Same",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-29",
+      "text": "Final answer? You can still phone your dad.",
+      "buttons": [
+        {
+          "label": "Final",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Phone him",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-30",
+      "text": "That'll be four dollars.",
+      "buttons": [
+        {
+          "label": "Put it on my tab",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Four dollars?",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-31",
+      "text": "You again.",
+      "buttons": [
+        {
+          "label": "Me again",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Wrong bar",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-32",
+      "text": "Let me get my glasses. Okay. You want to press THAT?",
+      "buttons": [
+        {
+          "label": "That one",
+          "does": "go-ahead"
+        },
+        {
+          "label": "The other one",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-33",
+      "text": "Somewhere a senior engineer just felt a chill.",
+      "buttons": [
+        {
+          "label": "Let them",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Sorry, senior",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-34",
+      "text": "I asked around. Nobody thinks you should.",
+      "buttons": [
+        {
+          "label": "Do it anyway",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Peer pressure wins",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-35",
+      "text": "Press it like you mean it or don't press it.",
+      "buttons": [
+        {
+          "label": "I mean it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "I don't",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-36",
+      "text": "Is this the hill? This button? Really?",
+      "buttons": [
+        {
+          "label": "This hill",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Another hill",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-37",
+      "text": "The house recommends a small cry first.",
+      "buttons": [
+        {
+          "label": "Cried already",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Need a minute",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-38",
+      "text": "Hands where I can see them. Now, slowly, the button.",
+      "buttons": [
+        {
+          "label": "Slowly",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Hands up",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-39",
+      "text": "Two kinds of people press this. You're the other kind.",
+      "buttons": [
+        {
+          "label": "Proudly",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Back away",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-40",
+      "text": "It's sticky. Everything here is sticky. Continue?",
+      "buttons": [
+        {
+          "label": "Continue",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Get a napkin",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-41",
+      "text": "You break it, you buy it. You can't afford it.",
+      "buttons": [
+        {
+          "label": "Break it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Hands in pockets",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-42",
+      "text": "I'm required to ask if you're sure. I don't care if you are.",
+      "buttons": [
+        {
+          "label": "Sure",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Not sure",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-43",
+      "text": "Heads you press it, tails you explain it to your dad.",
+      "buttons": [
+        {
+          "label": "Heads",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Tails",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-44",
+      "text": "Nothing good happens after 2 a.m. or after this button.",
+      "buttons": [
+        {
+          "label": "Nothing good, please",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Go home",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-45",
+      "text": "Sign here, here and here. Initial the wet spot.",
+      "buttons": [
+        {
+          "label": "Signed",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Not the wet spot",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-46",
+      "text": "That button and I have history. Be gentle.",
+      "buttons": [
+        {
+          "label": "Gentle",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Walk away",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-47",
+      "text": "You want the easy way, or the way you always do it?",
+      "buttons": [
+        {
+          "label": "The usual",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Neither",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-48",
+      "text": "I'd tell you to think about it, but I've met you.",
+      "buttons": [
+        {
+          "label": "No thoughts",
+          "does": "go-ahead"
+        },
+        {
+          "label": "One thought",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-49",
+      "text": "Careful. That one bites back.",
+      "buttons": [
+        {
+          "label": "Let it",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Keep my fingers",
+          "does": "cancel"
+        }
+      ]
+    },
+    {
+      "id": "gag-50",
+      "text": "Gary pressed that once. Ask him about it. Actually, don't.",
+      "buttons": [
+        {
+          "label": "Press it for Gary",
+          "does": "go-ahead"
+        },
+        {
+          "label": "Learn from Gary",
+          "does": "cancel"
+        }
+      ]
+    }
+  ]
+}

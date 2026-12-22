@@ -1,0 +1,174 @@
+{
+  "deck": "stat-roasts",
+  "title": "The Bartender's roasts from the user's own stats",
+  "lines": [
+    {
+      "id": "stat-01",
+      "text": "Third session on {project} today. It's not getting better, is it."
+    },
+    {
+      "id": "stat-02",
+      "text": "You've hit Stop {stops} times today. Your dad hits harder."
+    },
+    {
+      "id": "stat-03",
+      "text": "It's {time}. Normal people are asleep. You're asking a drunk robot for help."
+    },
+    {
+      "id": "stat-04",
+      "text": "{messages} messages and not one \"please\". Your mom would be so proud."
+    },
+    {
+      "id": "stat-05",
+      "text": "Claude's had {shots} shots and still has more confidence than your code."
+    },
+    {
+      "id": "stat-06",
+      "text": "Settings again. Looking for the \"make me good at this\" toggle?"
+    },
+    {
+      "id": "stat-07",
+      "text": "{project} has {sessions} sessions. Commitment issues much."
+    },
+    {
+      "id": "stat-08",
+      "text": "You've been in here {hours} hours. The bar closes at 2. So does your career."
+    },
+    {
+      "id": "stat-09",
+      "text": "You switched models again. It's not the model, bud."
+    },
+    {
+      "id": "stat-10",
+      "text": "Another new session. Running from your problems is still cardio."
+    },
+    {
+      "id": "stat-11",
+      "text": "{tabs} browser tabs open. Your RAM is filing a grievance."
+    },
+    {
+      "id": "stat-12",
+      "text": "Monday before 10 and you're already in here. Rough weekend?"
+    },
+    {
+      "id": "stat-13",
+      "text": "Friday after 4. Pushing to main now is a choice. A bad one. Carry on."
+    },
+    {
+      "id": "stat-14",
+      "text": "You approved that without reading it. Brave. Stupid, but brave."
+    },
+    {
+      "id": "stat-15",
+      "text": "Nice commit message. \"{commit}\". Hemingway's quaking."
+    },
+    {
+      "id": "stat-16",
+      "text": "{todos} TODOs in {project}. That's not a backlog, buddy. That's a lifestyle."
+    },
+    {
+      "id": "stat-17",
+      "text": "You wrote this at {time}. I can taste it."
+    },
+    {
+      "id": "stat-18",
+      "family": "stat-01",
+      "text": "Back on {project}. Third time today. It's starting to talk about you."
+    },
+    {
+      "id": "stat-19",
+      "family": "stat-01",
+      "text": "{project} again. Three sessions today. One of you should see other people."
+    },
+    {
+      "id": "stat-20",
+      "family": "stat-02",
+      "text": "{stops} Stops today. He's not a bus, chief."
+    },
+    {
+      "id": "stat-21",
+      "family": "stat-02",
+      "text": "You've yelled Stop {stops} times. He hears it in the walk-in cooler now."
+    },
+    {
+      "id": "stat-22",
+      "family": "stat-03",
+      "text": "{time}. Even the jukebox went home."
+    },
+    {
+      "id": "stat-23",
+      "family": "stat-03",
+      "text": "It's {time}. Your dad's up too. He's disappointed on a schedule."
+    },
+    {
+      "id": "stat-24",
+      "family": "stat-04",
+      "text": "{messages} messages in. You've been nicer to vending machines."
+    },
+    {
+      "id": "stat-25",
+      "family": "stat-05",
+      "text": "{shots} shots in him and he's still the one carrying this project."
+    },
+    {
+      "id": "stat-26",
+      "family": "stat-06",
+      "text": "Settings, huh. There's no switch for that. I looked."
+    },
+    {
+      "id": "stat-27",
+      "family": "stat-07",
+      "text": "{sessions} sessions on {project}. That's not a project. That's a standing reservation."
+    },
+    {
+      "id": "stat-28",
+      "family": "stat-08",
+      "text": "{hours} hours in here. We could've been charging you rent."
+    },
+    {
+      "id": "stat-29",
+      "family": "stat-08",
+      "text": "{hours} hours. The stool's filing for custody."
+    },
+    {
+      "id": "stat-30",
+      "family": "stat-09",
+      "text": "New model, same question. Let me know how that goes."
+    },
+    {
+      "id": "stat-31",
+      "family": "stat-10",
+      "text": "Another new session. The last one's still waiting by the phone."
+    },
+    {
+      "id": "stat-32",
+      "family": "stat-11",
+      "text": "{tabs} tabs. You're not reading those. You're collecting them."
+    },
+    {
+      "id": "stat-33",
+      "family": "stat-12",
+      "text": "Monday, before 10. Most people at least pretend to have a commute."
+    },
+    {
+      "id": "stat-34",
+      "family": "stat-13",
+      "text": "Friday after 4. Whatever you're about to do, do it Monday."
+    },
+    {
+      "id": "stat-35",
+      "family": "stat-15",
+      "text": "\"{commit}\". That's the whole message. Future you is going to be thrilled."
+    },
+    {
+      "id": "stat-36",
+      "family": "stat-16",
+      "text": "{todos} TODOs in {project}. One of them's eligible for a pension."
+    },
+    {
+      "id": "stat-37",
+      "family": "stat-17",
+      "text": "Committed at {time}. That's not a timestamp. That's a confession."
+    }
+  ]
+}

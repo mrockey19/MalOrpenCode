@@ -1,0 +1,166 @@
+{
+  "deck": "done",
+  "title": "Done lines",
+  "lines": [
+    {
+      "id": "malort-face-01",
+      "text": "Choked it down in {time}",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-02",
+      "text": "Kept it down for {time}",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-03",
+      "text": "Winced for {time}",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-04",
+      "text": "Made the face for {time}",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-05",
+      "text": "Got it past the tongue in {time}",
+      "tier": "malort-face"
+    },
+    {
+      "id": "malort-face-06",
+      "text": "Tasted it for {time}. Still do.",
+      "tier": "malort-face"
+    },
+    {
+      "id": "buzzed-01",
+      "text": "Knocked it back in {time}",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-02",
+      "text": "Held court for {time}",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-03",
+      "text": "Slid it down the bar in {time}",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-04",
+      "text": "Talked through all {time} of it",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-05",
+      "text": "Leaned on it for {time}",
+      "tier": "buzzed"
+    },
+    {
+      "id": "buzzed-06",
+      "text": "Told the whole bar about it for {time}",
+      "tier": "buzzed"
+    },
+    {
+      "id": "lit-01",
+      "text": "Headbutted it for {time}",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-02",
+      "text": "Broke a stool over it in {time}",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-03",
+      "text": "Shouted at it for {time}",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-04",
+      "text": "Took it out to the alley for {time}",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-05",
+      "text": "Went {time} with it. Lost a tooth.",
+      "tier": "lit"
+    },
+    {
+      "id": "lit-06",
+      "text": "Got carried out after {time}",
+      "tier": "lit"
+    },
+    {
+      "id": "hammered-01",
+      "text": "Cried on it for {time}",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-02",
+      "text": "Crawled out from under it in {time}",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-03",
+      "text": "Dropped it, picked most of it up in {time}",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-04",
+      "text": "Fell down the stairs with it for {time}",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-05",
+      "text": "Lost {time} in the walk-in cooler",
+      "tier": "hammered"
+    },
+    {
+      "id": "hammered-06",
+      "text": "Hugged it for {time}",
+      "tier": "hammered"
+    },
+    {
+      "id": "blackout-01",
+      "text": "Slid off the stool after {time}",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-02",
+      "text": "Went down with it in {time}",
+      "tier": "blackout"
+    },
+    {
+      "id": "blackout-03",
+      "text": "Lasted {time}",
+      "tier": "blackout"
+    },
+    {
+      "id": "hungover-01",
+      "text": "Got through it quietly in {time}",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-02",
+      "text": "Held my head for {time}",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-03",
+      "text": "Sweated it out in {time}",
+      "tier": "hungover"
+    },
+    {
+      "id": "hungover-04",
+      "text": "Regretted it for {time}",
+      "tier": "hungover"
+    },
+    {
+      "id": "designated-driver-01",
+      "text": "Done in {time}",
+      "tier": "designated-driver"
+    }
+  ]
+}

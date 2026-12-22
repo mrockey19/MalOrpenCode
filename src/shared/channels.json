@@ -1,0 +1,25 @@
+{
+  "channels": [
+    { "number": 1, "name": "Malört", "sites": ["malort.com"] },
+    {
+      "number": 2,
+      "name": "Guns",
+      "sites": ["ruger.com", "smith-wesson.com", "gunsandammo.com"]
+    },
+    {
+      "number": 3,
+      "name": "Butt rock",
+      "sites": [
+        "nickelback.com",
+        "creed.com",
+        "staind.com",
+        "godsmack.com",
+        "3doorsdown.com",
+        "puddleofmudd.com",
+        "seether.com",
+        "theoryofficial.com"
+      ]
+    },
+    { "number": 4, "name": "Maxim", "sites": ["maxim.com"] }
+  ]
+}
